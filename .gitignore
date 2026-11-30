@@ -18,3 +18,9 @@ equipo_uuid.txt
 __pycache__/
 *.pyc
 .abacus.donotdelete
+
+# Base de datos y laboratorio generados en ejecución
+securewatch.db
+securewatch.db-*
+p18_laboratorio/
+p18_antes.json
